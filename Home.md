@@ -16,6 +16,8 @@ See the [README](https://github.com/OSGeo/gdal-grass#readme) file.
 
 # Release management
 
+List of [milestones](https://github.com/OSGeo/gdal-grass/milestones).
+
 ## Tracking upstream changes
 
 The release policies of the GDAL-GRASS driver are (so far) fairly simple:
