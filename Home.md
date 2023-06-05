@@ -1,5 +1,9 @@
 # Introduction
 
+Description: GRASS GIS extension for the GDAL library
+
+GDAL is a translator library for raster geospatial data formats. As a library, it presents a single abstract data model to the calling application for all supported formats. This extension provides access to GRASS data via GDAL.
+
 This package contains the two standalone GDAL-GRASS GIS drivers
 (https://gdal.org/drivers/raster/grass.html and https://gdal.org/drivers/vector/grass.html)
 for [GRASS GIS](http://grass.osgeo.org/) raster and vector file support
@@ -8,7 +12,8 @@ in [GDAL](https://gdal.org/).
 This approach avoids circular dependencies with GRASS depending on GDAL,
 but GDAL with GRASS support depending on GRASS. With this driver package
 you configure and install GDAL normally, then build and install GRASS normally
-and finally build and install this driver in GDAL's "autoload" directory.
+and finally build and install this driver in
+[GDAL's "autoload" directory](https://gdal.org/user/configoptions.html#driver-management).
 
 # Usage
 
@@ -17,6 +22,11 @@ See the [README](https://github.com/OSGeo/gdal-grass#readme) file.
 # Where is the gdal-grass driver available?
 
 See: https://repology.org/project/gdal-grass/versions
+
+# Version number has been restarted
+
+Note that during the transit of this driver out of core GDAL we have decided to reset the version numbering back to 1.
+So: older packages show 3.x which the new driver is 1.x (or later).
 
 # Release management
 
