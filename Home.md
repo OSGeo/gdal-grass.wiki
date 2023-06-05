@@ -14,6 +14,10 @@ and finally build and install this driver in GDAL's "autoload" directory.
 
 See the [README](https://github.com/OSGeo/gdal-grass#readme) file.
 
+# Where is the gdal-grass driver available?
+
+See: https://repology.org/project/gdal-grass/versions
+
 # Release management
 
 List of [milestones](https://github.com/OSGeo/gdal-grass/milestones).
